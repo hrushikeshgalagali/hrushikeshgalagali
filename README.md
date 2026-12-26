@@ -27,7 +27,8 @@ Relevant learning and certifications: Python Bootcamp, Machine Learning A–Z, S
 
 | Project | Engineering focus |
 |---|---|
-| [AMBA APB Design and Verification](https://github.com/hrushikeshgalagali/apb-design-verification) | Register peripheral, randomized scoreboard, 2,889 verified transfers, synthesis |
+| [RISC-V RV32I Core](https://github.com/hrushikeshgalagali/riscv-rv32i-core) | SystemVerilog single-cycle processor, 222 signature checks, trap tests and Yosys synthesis |
+| [AMBA APB Design and Verification](https://github.com/hrushikeshgalagali/apb-design-verification) | Register peripheral, randomized scoreboard, 2,889 verified transfers, synthesis, bounded formal proof |
 | [Battery Digital Twin](https://github.com/hrushikeshgalagali/battery-digital-twin) | CNN–BiLSTM inference, RC battery model, Keras/NumPy parity, FastAPI, React |
 | [Asynchronous FIFO RTL](https://github.com/hrushikeshgalagali/async-fifo-rtl) | SystemVerilog, Gray pointers, CDC, randomized regression, Yosys synthesis |
 | [Embedded Firmware Controller](https://github.com/hrushikeshgalagali/embedded-firmware-controller) | C, state machines, fault diagnostics, HAL, host tests |
