@@ -1,16 +1,35 @@
 ![Engineering portfolio: RTL verification, embedded systems, and battery digital twins](assets/engineering-banner.svg)
 
-# Engineering portfolio
+# Hrushikesh Galagali
 
-**RTL & verification · Embedded systems · Battery digital twins · Applied data engineering**
+**Final-year B.E. Electrical and Electronics Engineering student | DSATM, Bengaluru | Class of 2027**
+
+Building towards a career in VLSI, RTL design, design verification and embedded systems. My engineering interests include digital hardware, reliable firmware, automotive electronics and battery management.
+
+## Engineering experience
+
+- **Battery Digital Twin:** academic team project on battery state estimation. Explore the published SoC implementation, simulation, trained model and reproducible verification evidence below.
+- **BEV competition car:** team captain and project lead of a 27-member multidisciplinary team at SEVC 2026; worked on electrical integration, power distribution, high-voltage wiring and BMS integration. The team cleared electrical safety scrutineering and received three awards.
+- **Industrial automation:** PLC and conveyor-control internship experience, including sequencing, interlocks and HMI fundamentals.
+
+## Technical skills and learning
+
+| Area | Tools and concepts |
+|---|---|
+| RTL / verification (developing) | Verilog, SystemVerilog, FIFO, CDC, simulation, synthesis |
+| Embedded | C, Embedded C, ESP32, ARM7, GPIO, ADC, PWM, timers, interrupts, CAN |
+| Engineering software | Python, MATLAB/Simulink, NumPy, Pandas, scikit-learn, Keras |
+| Automation | CODESYS, ladder logic, counters, timers, interlocks |
+
+Relevant learning and certifications: Python Bootcamp, Machine Learning A–Z, SAP Data & Analytics (Business Data Cloud).
 
 ## Featured projects
 
 | Project | Engineering focus |
 |---|---|
-| [Battery Digital Twin](https://github.com/hrushikeshgalagali/battery-digital-twin) | CNN–BiLSTM inference, RC battery model, FastAPI, React |
-| [Asynchronous FIFO RTL](https://github.com/hrushikeshgalagali/async-fifo-rtl) | SystemVerilog, Gray pointers, clock-domain crossing |
-| [Embedded Firmware Controller](https://github.com/hrushikeshgalagali/embedded-firmware-controller) | C, state machines, watchdog, host tests |
+| [Battery Digital Twin](https://github.com/hrushikeshgalagali/battery-digital-twin) | CNN–BiLSTM inference, RC battery model, Keras/NumPy parity, FastAPI, React |
+| [Asynchronous FIFO RTL](https://github.com/hrushikeshgalagali/async-fifo-rtl) | SystemVerilog, Gray pointers, CDC, randomized regression, Yosys synthesis |
+| [Embedded Firmware Controller](https://github.com/hrushikeshgalagali/embedded-firmware-controller) | C, state machines, fault diagnostics, HAL, host tests |
 | [Satellite Telemetry Simulator](https://github.com/hrushikeshgalagali/satellite-telemetry-simulator) | Binary packets, CRC, fault recovery |
 | [CAN Diagnostics](https://github.com/hrushikeshgalagali/can-diagnostics) | CAN frame decoding and fault detection |
 | [Predictive Maintenance Lab](https://github.com/hrushikeshgalagali/predictive-maintenance-lab) | Group-held-out ML evaluation on synthetic data |
