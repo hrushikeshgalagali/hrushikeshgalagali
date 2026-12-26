@@ -1,3 +1,5 @@
+![Engineering portfolio: RTL verification, embedded systems, and battery digital twins](assets/engineering-banner.svg)
+
 # Engineering portfolio
 
 **RTL & verification · Embedded systems · Battery digital twins · Applied data engineering**

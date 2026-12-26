@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="305" viewBox="0 0 1200 305">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101d35"/><stop offset="1" stop-color="#163d50"/></linearGradient><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M 30 0 L 0 0 0 30" fill="none" stroke="#8096ac" stroke-opacity=".13"/></pattern></defs>
+<rect width="1200" height="305" rx="24" fill="url(#bg)"/><rect width="1200" height="305" rx="24" fill="url(#grid)"/>
+<path d="M0 30H190L235 75H368M0 275H150L205 220H320M1200 26H1100L1050 76H965M1200 280H1120L1060 220H955" fill="none" stroke="#57d6c5" stroke-opacity=".55" stroke-width="2"/>
+<g fill="#57d6c5"><circle cx="368" cy="75" r="5"/><circle cx="320" cy="220" r="5"/><circle cx="965" cy="76" r="5"/><circle cx="955" cy="220" r="5"/></g>
+<g transform="translate(975 105)" fill="none" stroke="#57d6c5" stroke-width="3"><rect x="0" y="0" width="104" height="104" rx="12"/><rect x="23" y="23" width="58" height="58" rx="5" opacity=".5"/><path d="M15 0V-15 M38 0V-15M65 0V-15M89 0V-15 M15 104V119M38 104V119M65 104V119M89 104V119 M0 15H-15M0 38H-15M0 65H-15M0 89H-15 M104 15H119M104 38H119M104 65H119M104 89H119"/></g>
+<text x="65" y="79" font-family="Arial, sans-serif" font-size="17" letter-spacing="4" fill="#57d6c5" font-weight="bold">ELECTRICAL &amp; COMPUTER ENGINEERING</text>
+<text x="65" y="153" font-family="Arial, sans-serif" font-size="53" fill="#f4f7ff" font-weight="bold">Engineering portfolio</text>
+<text x="68" y="192" font-family="Arial, sans-serif" font-size="22" fill="#c1d6e1">RTL verification  /  Embedded systems  /  Battery digital twins</text>
+<path d="M68 234H780" stroke="#57d6c5" stroke-opacity=".7"/><text x="68" y="265" font-size="16" font-family="Arial, sans-serif" fill="#c1d6e1">Design. Simulate. Verify. Document.</text>
+</svg>
